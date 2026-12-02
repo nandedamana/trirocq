@@ -35,7 +35,7 @@ Module tnum.
      *)
     Definition wellformed (tn : t SIZE) :=
       forall i, i < SIZE ->
-                uint_ith (m tn) i = one -> uint_ith (v tn) i = zero.
+                uint_ith (m tn) i = true -> uint_ith (v tn) i = false.
 
     Lemma ith_m_simplify n1 n2 i :
       ith_m (cons SIZE n1 n2) i = uint_ith n2 i.

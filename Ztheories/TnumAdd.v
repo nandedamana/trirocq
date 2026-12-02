@@ -518,7 +518,7 @@ Section linux_tnum_addition.
      *)
     Lemma tnum_add_optimal : forall [SIZE] (P Q : tnum.t SIZE) i (hidx : i < SIZE),
       tnum.wellformed P -> tnum.wellformed Q ->
-      tnum.ith_m (tnum_add P Q) i = one ->
+      tnum.ith_m (tnum_add P Q) i = true ->
       exists p q p' q',
         ingamma p P /\ ingamma q Q /\
           ingamma p' P /\ ingamma q' Q /\
